@@ -234,3 +234,12 @@ After changing `backend/requirements.txt` (e.g. the LangChain pins), rebuild ima
 - Scanned / image-only PDFs are not supported — requires a text-layer PDF
 - All three API keys (Gemini, OpenAI, Anthropic) are required for full functionality
 - The Book/ directory at the repo root is where the standalone ingest script looks for PDFs
+
+
+## Contributing
+
+QuizMark started as a capstone project and is now open source — contributions are very welcome, whether that's code, testing with a real textbook from your subject, feedback from your classroom, or documentation fixes. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and check the issues labelled `good first issue` if you're looking for a place to begin.
+
+## License
+
+QuizMark is licensed under the [MIT License](LICENSE). You're free to use, copy, modify, and distribute it — including self-hosting it for your own school or institution — as long as the copyright notice is kept. The software is provided "as is", without warranty of any kind.
